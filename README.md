@@ -7,6 +7,18 @@ storyboard.json ─► validate ─► script ─► narration ─► keyframes 
    (contract)     (schema)   (Gemini)  (Gemini TTS)  (FLUX/CF)  (Wan/FFmpeg) (ACE-Step) (FFmpeg)    film_9x16.mp4
 ```
 
+## The film
+
+*The Smoke Still Finds Me* is a short, gentle film of about 75 seconds, painted in a warm hand-made gouache style: ochre, terracotta and deep green, soft morning light, visible paper grain. A woman's voice narrates it in Amharic, with English subtitles. Under the voice, a quiet score of plucked strings and soft hand drum drops lower whenever she speaks.
+
+The film opens on an Ethiopian highland village at dawn, with round thatched houses, eucalyptus trees and mist on the hills, and a thin line of smoke rising from one home. Inside, we meet Etenesh, an elderly grandmother in a white netela shawl, roasting green coffee beans over charcoal the way her mother taught her. A close-up shows the beans darkening and crackling, "like they are laughing". She carries the smoking pan to her ten-year-old granddaughter, Liya, who leans in with her eyes closed to greet the smoke.
+
+The middle of the film slows down on details. Old hands grind the beans in a wooden mortar, hands "that had done this ten thousand times". Coffee pours in a high thin stream from a black clay jebena into small cups: the first cup, abol, "strong, like the morning". Then the turning point comes. Etenesh places the jebena in Liya's small hands and guides them, telling her, "Slowly. Coffee is not about the coffee." A wide shot gives the answer: neighbours sitting in a circle with their cups, talking and laughing. "It is about who comes to sit with you."
+
+The last shot moves to the present. In a small kitchen far from home, a pan of coffee smokes on the stove beside an empty wooden stool, with the grandmother's folded shawl resting on it. The narrator, now grown, says the smoke still finds her every morning, "and so does she." The film ends on a card that reads **Made with AI** and names the tools used.
+
+The film is made for young people who live far from their family's home town, to leave them with the urge to reach out to a grandparent. Etenesh and Liya are fictional, and the voice is a stock synthetic voice, not a cloned one. Each shot's purpose is written in `storyboard.json` (`shots[].reason`) and in [DESIGN.md](DESIGN.md).
+
 ## Quick start (from a clean clone)
 
 You need **Python 3.10+**, **FFmpeg** on your PATH, and free accounts with Google AI Studio and Cloudflare. Kaggle is optional and only needed for the GPU stages.
